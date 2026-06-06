@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://bgxjytb2fv2k5"]
+
+[ext_resource type="Script" uid="uid://ggoklahgsy2t" path="res://main.gd" id="1_1bvp3"]
+[ext_resource type="PackedScene" uid="uid://0inrj84io4ek" path="res://player.tscn" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://3luk4050ta3t" path="res://koridor2.tscn" id="2_lquwl"]
+[ext_resource type="PackedScene" uid="uid://d0cvo8bsgovoc" path="res://koridor1.tscn" id="3_lquwl"]
+[ext_resource type="PackedScene" uid="uid://fievhvww1b5b" path="res://koridor3.tscn" id="4_7mycd"]
+[ext_resource type="Texture2D" uid="uid://b6ymb58bgqyjv" path="res://images.jpg" id="5_272bh"]
+[ext_resource type="AudioStream" uid="uid://b66lxdu8o6171" path="res://Derya Uluğ - Sana Çıkıyor Yollar BMW M5 E60.mp3" id="7_272bh"]
+[ext_resource type="Script" uid="uid://1ktvfn6t7x1g" path="res://sprite_3d.gd" id="8_5vw27"]
+
+[node name="Node3D" type="Node3D" unique_id=665605474]
+script = ExtResource("1_1bvp3")
+map_scenes = Array[PackedScene]([ExtResource("2_lquwl"), ExtResource("3_lquwl"), ExtResource("4_7mycd")])
+segment_length = 240.0
+initial_segments = 10
+player_path = NodePath("Player")
+
+[node name="Player" parent="." unique_id=44641967 instance=ExtResource("1_ig7tw")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -103.98141, 30.630592, -10.803984)
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="Player" unique_id=1304487141]
+transform = Transform3D(-0.033836994, -0.9639287, 0.26400113, 0.33098072, 0.23843877, 0.9130163, -0.94303066, 0.11827303, 0.31097376, -0.93011856, 127.37142, -58.688747)
+stream = ExtResource("7_272bh")
+autoplay = true
+
+[node name="RemoteTransform3D" type="RemoteTransform3D" parent="Player" unique_id=2097335620]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -0.24943173, 3.5432696, 10.761101)
+remote_path = NodePath("../../Camera3D2")
+update_rotation = false
+
+[node name="Camera3D2" type="Camera3D" parent="." unique_id=1812352414]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -114.74251, 34.173862, -11.053416)
+doppler_tracking = 2
+current = true
+fov = 72.1
+near = 0.054
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=91786694]
+transform = Transform3D(0.94303066, -0.11827298, -0.3109738, 0.33098072, 0.23843877, 0.9130163, -0.033836953, -0.9639287, 0.26400116, 12.158299, 163.11978, 7.265916)
+light_energy = 5.275
+light_volumetric_fog_energy = 14.2
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=945977287]
+transform = Transform3D(-6.5646095e-06, 0, 8027.1436, 0, 149.64278, 0, -150.18076, 0, -0.00035087758, 672.82886, 11.333481, 19.343517)
+pixel_size = 0.025
+texture = ExtResource("5_272bh")
+script = ExtResource("8_5vw27")
+
+[node name="SubViewport" type="SubViewport" parent="." unique_id=1531981233]
+transparent_bg = true

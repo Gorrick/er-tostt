@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://b6ccc7w5eefy2"]
+
+[ext_resource type="PackedScene" uid="uid://dq2k6fkqtqk6t" path="res://yikilanbina2.glb" id="1_oqhhq"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_oqhhq"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_eh4au"]
+sky_material = SubResource("ProceduralSkyMaterial_oqhhq")
+
+[sub_resource type="Environment" id="Environment_a2rui"]
+background_mode = 3
+sky = SubResource("Sky_eh4au")
+tonemap_mode = 2
+glow_enabled = true
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_eh4au"]
+size = Vector3(27.52658, 3.8771973, 15.336792)
+
+[node name="kirilanBina2" type="Area3D" unique_id=335886396]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=865668421]
+environment = SubResource("Environment_a2rui")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=15024829]
+transform = Transform3D(1.1875098, 0, 0, 0, 8.768984, 0, 0, 0, 0.9529268, -0.5684623, -2.139367, 2.095337)
+shape = SubResource("BoxShape3D_eh4au")
+
+[node name="yikilanbina2" parent="." unique_id=1400899669 instance=ExtResource("1_oqhhq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.67222893, 0, 0.95113254)

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b66lxdu8o6171"
+path="res://.godot/imported/Derya Uluğ - Sana Çıkıyor Yollar BMW M5 E60.mp3-0dd3a5c2169a8900197725393e810afc.mp3str"
+
+[deps]
+
+source_file="res://Derya Uluğ - Sana Çıkıyor Yollar BMW M5 E60.mp3"
+dest_files=["res://.godot/imported/Derya Uluğ - Sana Çıkıyor Yollar BMW M5 E60.mp3-0dd3a5c2169a8900197725393e810afc.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

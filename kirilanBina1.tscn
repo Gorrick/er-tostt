@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://g8monthj8ode"]
+
+[ext_resource type="PackedScene" uid="uid://dfk0xbqakianf" path="res://yikilanbina1.glb" id="2_5p046"]
+[ext_resource type="Script" uid="uid://dq074ot1sbk2q" path="res://yikilanbina_1.gd" id="2_twx3w"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5j546"]
+size = Vector3(16.075317, 0.53795755, 17.815674)
+
+[node name="yikilanbina1" type="Area3D" unique_id=140606800]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.5, 16.784, 0)
+script = ExtResource("2_twx3w")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=647262371]
+transform = Transform3D(1, 0, 0, 0, 8.768984, 0, 0, 0, 1, -8.542297, 0.8151169, 0.3805542)
+shape = SubResource("BoxShape3D_5j546")
+
+[node name="yikilanbina1" parent="." unique_id=928581980 instance=ExtResource("2_5p046")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.671095, -2.6442223, -1.608532)
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+
+[editable path="yikilanbina1"]

@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://cgtyc8o0dabsb"]
+
+[ext_resource type="PackedScene" uid="uid://cnjdervvplp7j" path="res://koridor2.glb" id="1_2sxnx"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ik5xw"]
+size = Vector3(2.0847168, 1, 2.1405945)
+
+[node name="TrackSegment" type="StaticBody3D" unique_id=1656653016]
+
+[node name="koridor22" parent="." unique_id=1129995815 instance=ExtResource("1_2sxnx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.355888, 21.000975, -3.105606)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="koridor22" unique_id=1883263251]
+transform = Transform3D(-109.16299, 0, 0, 0, 1.2748363, 0, 0, 0, 35.305786, 6.258753, -21.000975, 0.518116)
+shape = SubResource("BoxShape3D_ik5xw")

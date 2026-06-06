@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://d0cvo8bsgovoc"]
+
+[ext_resource type="PackedScene" uid="uid://b1bkloc2jbs17" path="res://alidengelenkoridor.glb" id="1_j5iia"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_j5iia"]
+size = Vector3(23.49707, 2.9857025, 1)
+
+[node name="Node3D" type="StaticBody3D" unique_id=1698508066]
+
+[node name="alidengelenkoridor" parent="." unique_id=1642167806 instance=ExtResource("1_j5iia")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -119.95181, 20, 0.19845963)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1565655806]
+transform = Transform3D(10, 0, 0, 0, 15.238084, 0, 0, 0, 10, -115.311584, 15.129151, -30.93819)
+shape = SubResource("BoxShape3D_j5iia")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=549684209]
+transform = Transform3D(10, 0, 0, 0, 23.22, 0, 0, 0, 10, -122.208664, 26.780579, 36.96378)
+shape = SubResource("BoxShape3D_j5iia")

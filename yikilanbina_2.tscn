@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://boq5km4r142ni"]
+
+[ext_resource type="PackedScene" uid="uid://dq2k6fkqtqk6t" path="res://yikilanbina2.glb" id="1_6x6s3"]
+
+[node name="yikilanbina2" unique_id=901422072 instance=ExtResource("1_6x6s3")]
+
+[node name="3katllı_001" parent="3katllı_005" parent_id_path=PackedInt32Array(1085257208) index="0" unique_id=1463403004]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.369162e-07, 0, -9.995478)

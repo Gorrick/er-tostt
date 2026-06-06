@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://3luk4050ta3t"]
+
+[ext_resource type="PackedScene" uid="uid://dr4nbhfvks3p6" path="res://koridor2isik.glb" id="2_mu27v"]
+[ext_resource type="PackedScene" uid="uid://g8monthj8ode" path="res://kirilanBina1.tscn" id="2_uxbeo"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_71eu6"]
+size = Vector3(23.49707, 2.825859, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5j546"]
+size = Vector3(16.075317, 0.53795755, 17.815674)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_uxbeo"]
+size = Vector3(30.709747, 36.77191, 10.124176)
+
+[node name="Node3D" type="Area3D" unique_id=1404823250]
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="." unique_id=1431529934]
+transform = Transform3D(24.1, 0, 0, 0, 200, 0, 0, 0, 37.622, -796.7096, 648.6256, -885.3181)
+shape = SubResource("BoxShape3D_71eu6")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=690451101]
+transform = Transform3D(10, 0, 0, 0, 15.238084, 0, 0, 0, 10, -115.311584, 15.129151, -33.019997)
+shape = SubResource("BoxShape3D_71eu6")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=336213374]
+transform = Transform3D(10, 0, 0, 0, 22.37309, 0, 0, 0, 10, -122.208664, 24.992483, 36.240757)
+shape = SubResource("BoxShape3D_71eu6")
+
+[node name="yikilanbina1" parent="." unique_id=476371804 groups=["Bullet", "player"] instance=ExtResource("2_uxbeo")]
+transform = Transform3D(0.007661939, 0, -0.9999707, 0, 1, 0, 0.9999707, 0, 0.007661939, -13.095158, 20.722069, 7.1060467)
+
+[node name="CollisionShape3D" parent="yikilanbina1" index="0" unique_id=647262371]
+transform = Transform3D(1, 0, 0, 0, 78.654434, 0, 0, 0, 0.4214632, -8.542308, -3.7182136, -1.459049)
+
+[node name="RigidBody3D" type="RigidBody3D" parent="." unique_id=879767567]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -119.94213, 19.860106, 2.274043)
+mass = 1000.0
+gravity_scale = 0.0
+
+[node name="koridor2isik" parent="RigidBody3D" unique_id=1726794822 instance=ExtResource("2_mu27v")]
+
+[node name="CollisionShape3D9" type="CollisionShape3D" parent="RigidBody3D" unique_id=192366594]
+transform = Transform3D(-0.0076618516, 0, 0.9999707, 0, 76.89508, 0, -0.9999707, 0, -0.0076618516, -72.22215, 2.2319088, -12.663605)
+shape = SubResource("BoxShape3D_5j546")
+
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="RigidBody3D" unique_id=992111805]
+transform = Transform3D(-0.79330856, 0, 8.742278e-08, 0, 1, 0, -6.9353234e-08, 0, -1, 39.306084, 0.7303333, -11.826751)
+shape = SubResource("BoxShape3D_uxbeo")
+
+[node name="CollisionShape3D7" type="CollisionShape3D" parent="RigidBody3D" unique_id=1124939872]
+transform = Transform3D(-0.4031864, 0, 8.742277e-08, 0, 0.9999999, 0, -3.5247677e-08, 0, -0.9999999, 80.81437, 0.87932205, 4.5635495)
+shape = SubResource("BoxShape3D_uxbeo")
+
+[node name="CollisionShape3D6" type="CollisionShape3D" parent="RigidBody3D" unique_id=204276716]
+transform = Transform3D(-0.7638244, 0, 8.742277e-08, 0, 0.99999994, 0, -6.677565e-08, 0, -0.99999994, 26.743706, 0.3494053, 14.490253)
+shape = SubResource("BoxShape3D_uxbeo")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="RigidBody3D" unique_id=1712854776]
+transform = Transform3D(-0.2658312, 0, 8.742278e-08, 0, 1, 0, -2.3239702e-08, 0, -1, -24.421303, -0.22073555, 3.9928944)
+shape = SubResource("BoxShape3D_uxbeo")
+
+[node name="CollisionShape3D8" type="CollisionShape3D" parent="RigidBody3D" unique_id=1502746258]
+transform = Transform3D(-0.2658312, 0, 8.742278e-08, 0, 1, 0, -2.3239702e-08, 0, -1, -46.153725, -0.22073555, 22.166414)
+shape = SubResource("BoxShape3D_uxbeo")
+
+[editable path="yikilanbina1"]
+[editable path="yikilanbina1/yikilanbina1"]
